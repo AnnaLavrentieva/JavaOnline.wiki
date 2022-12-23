@@ -1,3 +1,5 @@
+# Insertion sort
+
 Insertion sort is a simple sorting algorithm that builds the final sorted array(or list) one item at a time by comparisons.  
 The array is virtually split into a sorted and an unsorted part. Values from the unsorted part are picked and placed at the correct position in the sorted part.
 It provides several advantages:
@@ -34,46 +36,7 @@ The space complexity of insertion sort is O(1). It is because, in insertion sort
 
 Below is the implementation:
 
-public class Insert  
-{  
-    void insert(int a[]) /* function to sort an aay with insertion sort */  
-{  
-    int i, j, temp;  
-    int n = a.length;  
-    for (i = 1; i < n; i++) {  
-        temp = a[i];  
-        j = i - 1;  
-  
-        while(j>=0 && temp <= a[j])  /* Move the elements greater than temp to one position ahead from their current position*/  
-        {    
-            a[j+1] = a[j];     
-            j = j-1;    
-        }    
-        a[j+1] = temp;    
-    }  
-}  
-void printArr(int a[]) /* function to print the array */  
-{  
-    int i;  
-    int n = a.length;  
-    for (i = 0; i < n; i++)  
-    System.out.print(a[i] + " ");  
-}  
-  
-    public static void main(String[] args) {  
-    int a[] = { 92, 50, 5, 20, 11, 22 };  
-    Insert i1 = new Insert();  
-    System.out.println("\nBefore sorting array elements are - ");  
-    i1.printArr(a);  
-    i1.insert(a);  
-    System.out.println("\n\nAfter sorting array elements are - ");  
-    i1.printArr(a);  
-    System.out.println();  
-    }  
-}  
-
-
-public class InsertionSort {
+ public class InsertionSort {
 	/*Function to sort array using insertion sort*/
 	void sort(int arr[])
 	{
@@ -113,7 +76,10 @@ public class InsertionSort {
 
 		printArray(arr);
 	}
-};
+ };
+
+Output:
+5 6 11 12 13
 
 Below is a visual representation:
 
