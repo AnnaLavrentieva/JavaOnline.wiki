@@ -36,6 +36,7 @@ Below is the implementation:
 
 
 
+
 public class InsertionSort {
 	/*Function to sort array using insertion sort*/
 	void sort(int arr[])
@@ -78,8 +79,9 @@ public class InsertionSort {
 	}
 };
 
+Below is a visual representation:
 
-/* This code is contributed by Rajat Mishra. */
+[visual representation](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 
 
 
