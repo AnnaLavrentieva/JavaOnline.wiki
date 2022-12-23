@@ -8,14 +8,74 @@ It provides several advantages:
 * Stable; i.e., does not change the relative order of elements with equal keys
 * In-place; i.e., only requires a constant amount O(1) of additional memory space
 
-Insertion Sort Algorithm 
-To sort an array of size N in ascending order: 
-Iterate from arr[1] to arr[N] over the array. 
-Compare the current element (key) to its predecessor. 
-If the key element is smaller than its predecessor, compare it to the elements before. Move the greater elements one position up to make space for the swapped element.
+Algorithm 
 
-Big O Notation
-Time Complexity: O(N^2) 
+The simple steps of achieving the insertion sort are listed as follows -
+
+Step 1 - If the element is the first element, assume that it is already sorted. Return 1.
+Step 2 - Pick the next element, and store it separately in a key.
+Step 3 - Now, compare the key with all elements in the sorted array.
+Step 4 - If the element in the sorted array is smaller than the current element, then move to the next element. Else, shift greater elements in the array towards the right.
+Step 5 - Insert the value.
+Step 6 - Repeat until the array is sorted.
+
+Time Complexity
+
+Best Case - O(n)
+It occurs when there is no sorting required, i.e. the array is already sorted. The best-case time complexity of insertion sort is O(n).
+Average Case - O(n^2)
+It occurs when the array elements are in jumbled order that is not properly ascending and not properly descending. The average case time complexity of insertion sort is O(n^2).
+Worst Case - O(n^2)
+It occurs when the array elements are required to be sorted in reverse order. That means suppose you have to sort the array elements in ascending order, but its elements are in descending order. The worst-case time complexity of insertion sort is O(n^2).
+
 Auxiliary Space: O(1)
-Insertion sort takes maximum time to sort if elements are sorted in reverse order. And it takes minimum time (Order of n) when elements are already sorted. 
+
+The space complexity of insertion sort is O(1). It is because, in insertion sort, an extra variable is required for swapping.
+
+Below is the implementation:
+
+// Java program for implementation of Insertion Sort
+public class InsertionSort {
+	/*Function to sort array using insertion sort*/
+	void sort(int arr[])
+	{
+		int n = arr.length;
+		for (int i = 1; i < n; ++i) {
+			int key = arr[i];
+			int j = i - 1;
+
+			/* Move elements of arr[0..i-1], that are
+			greater than key, to one position ahead
+			of their current position */
+			while (j >= 0 && arr[j] > key) {
+				arr[j + 1] = arr[j];
+				j = j - 1;
+			}
+			arr[j + 1] = key;
+		}
+	}
+
+	/* A utility function to print array of size n*/
+	static void printArray(int arr[])
+	{
+		int n = arr.length;
+		for (int i = 0; i < n; ++i)
+			System.out.print(arr[i] + " ");
+
+		System.out.println();
+	}
+
+	// Driver method
+	public static void main(String args[])
+	{
+		int arr[] = { 12, 11, 13, 5, 6 };
+
+		InsertionSort ob = new InsertionSort();
+		ob.sort(arr);
+
+		printArray(arr);
+	}
+};
+
+
 
