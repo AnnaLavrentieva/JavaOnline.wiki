@@ -39,8 +39,7 @@ The space complexity of insertion sort is O(1). It is because, in insertion sort
 
 ## Implementation in Java
 
-'''
-
+```
  public class InsertionSort {
 	void sort(int arr[])
 	{
@@ -82,7 +81,7 @@ The space complexity of insertion sort is O(1). It is because, in insertion sort
 	}
  }
 
-'''
+```
 
 Output:
 5 6 11 12 13
