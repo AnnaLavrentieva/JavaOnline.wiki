@@ -86,6 +86,8 @@ Output:
 ## Visual representation
 
 [visual representation (press the button /Insertion Sort/)](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
+
+
 ![Insertion-sort-example](https://user-images.githubusercontent.com/116731316/209329777-541999ed-029c-4fd8-b4b7-a2a09c0cd35f.png)
 
 
