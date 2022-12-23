@@ -34,7 +34,8 @@ The space complexity of insertion sort is O(1). It is because, in insertion sort
 
 Below is the implementation:
 
-// Java program for implementation of Insertion Sort
+
+
 public class InsertionSort {
 	/*Function to sort array using insertion sort*/
 	void sort(int arr[])
