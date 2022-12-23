@@ -23,11 +23,11 @@ The simple steps of achieving the insertion sort are listed as follows:
 
 ## Time Complexity
 
-Best Case
+* Best Case
 It occurs when there is no sorting required, i.e. the array is already sorted. The best-case time complexity of insertion sort is O(n).
-Average Case
+* Average Case
 It occurs when the array elements are in jumbled order that is not properly ascending and not properly descending. The average case time complexity of insertion sort is O(n^2).
-Worst Case
+* Worst Case
 It occurs when the array elements are required to be sorted in reverse order. That means suppose you have to sort the array elements in ascending order, but its elements are in descending order. The worst-case time complexity of insertion sort is O(n^2).
 
 ## Auxiliary Space
