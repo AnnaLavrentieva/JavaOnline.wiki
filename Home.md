@@ -6,20 +6,20 @@ It provides several advantages:
 * Simple implementation;
 * Efficient for (quite) small data sets, much like other quadratic (i.e.,O(n2)) sorting algorithms;
 * More efficient in practice than most other simple quadratic algorithms such as selection sortor bubble sort;
-* Adaptive, i.e., efficient for data sets that are already substantially sorted: the time complexity is O(kn) when each element in the input is no more than k places away from its sorted position
-* Stable; i.e., does not change the relative order of elements with equal keys
-* In-place; i.e., only requires a constant amount O(1) of additional memory space
+* Adaptive, i.e., efficient for data sets that are already substantially sorted: the time complexity is O(kn) when each element in the input is no more than k places away from its sorted position;
+* Stable; i.e., does not change the relative order of elements with equal keys;
+* In-place; i.e., only requires a constant amount O(1) of additional memory space.
 
 ## Algorithm 
 
 The simple steps of achieving the insertion sort are listed as follows:
 
-Step 1 - If the element is the first element, assume that it is already sorted. Return 1.
-Step 2 - Pick the next element, and store it separately in a key.
-Step 3 - Now, compare the key with all elements in the sorted array.
-Step 4 - If the element in the sorted array is smaller than the current element, then move to the next element. Else, shift greater elements in the array towards the right.
-Step 5 - Insert the value.
-Step 6 - Repeat until the array is sorted.
+* Step 1 - If the element is the first element, assume that it is already sorted. Return 1.
+* Step 2 - Pick the next element, and store it separately in a key.
+* Step 3 - Now, compare the key with all elements in the sorted array.
+* Step 4 - If the element in the sorted array is smaller than the current element, then move to the next element. Else, shift greater elements in the array towards the right.
+* Step 5 - Insert the value.
+* Step 6 - Repeat until the array is sorted.
 
 ## Time Complexity
 
