@@ -81,7 +81,7 @@ public class InsertionSort {
 
 Below is a visual representation:
 
-[visual representation](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
+[visual representation (press the button /Insertion Sort/)](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 
 
 
