@@ -10,9 +10,9 @@ It provides several advantages:
 * Stable; i.e., does not change the relative order of elements with equal keys
 * In-place; i.e., only requires a constant amount O(1) of additional memory space
 
-Algorithm 
+## Algorithm 
 
-The simple steps of achieving the insertion sort are listed as follows -
+The simple steps of achieving the insertion sort are listed as follows:
 
 Step 1 - If the element is the first element, assume that it is already sorted. Return 1.
 Step 2 - Pick the next element, and store it separately in a key.
@@ -21,23 +21,22 @@ Step 4 - If the element in the sorted array is smaller than the current element,
 Step 5 - Insert the value.
 Step 6 - Repeat until the array is sorted.
 
-Time Complexity
+## Time Complexity
 
-Best Case - O(n)
+Best Case
 It occurs when there is no sorting required, i.e. the array is already sorted. The best-case time complexity of insertion sort is O(n).
-Average Case - O(n^2)
+Average Case
 It occurs when the array elements are in jumbled order that is not properly ascending and not properly descending. The average case time complexity of insertion sort is O(n^2).
-Worst Case - O(n^2)
+Worst Case
 It occurs when the array elements are required to be sorted in reverse order. That means suppose you have to sort the array elements in ascending order, but its elements are in descending order. The worst-case time complexity of insertion sort is O(n^2).
 
-Auxiliary Space: O(1)
+## Auxiliary Space
 
 The space complexity of insertion sort is O(1). It is because, in insertion sort, an extra variable is required for swapping.
 
-Below is the implementation:
+## Implementation in Java
 
  public class InsertionSort {
-	/*Function to sort array using insertion sort*/
 	void sort(int arr[])
 	{
 		int n = arr.length;
@@ -76,14 +75,18 @@ Below is the implementation:
 
 		printArray(arr);
 	}
- };
+ }
 
 Output:
 5 6 11 12 13
 
-Below is a visual representation:
+## Visual representation
 
 [visual representation (press the button /Insertion Sort/)](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
+![Insertion-sort-example](https://user-images.githubusercontent.com/116731316/209329777-541999ed-029c-4fd8-b4b7-a2a09c0cd35f.png)
+
+
+
 
 
 
