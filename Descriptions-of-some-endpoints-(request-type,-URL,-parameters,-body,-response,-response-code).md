@@ -39,7 +39,7 @@ carId: b4ed93fd-e2f5-443e-863b-1ec50c16f058 (ID of the car to retrieve informati
 * URL: https://wine.com.ua/users/{userId}
 * Parameters:  
 userId: d02b9ef0-c60e-4e17-ad4b-d20f62abd0ce (ID of the user to update)  
-* Body (JSON):
+* Body (JSON):  
 {
 "name": "Laska Vesela",
 "email": "laska@gmail.com",
@@ -47,4 +47,14 @@ userId: d02b9ef0-c60e-4e17-ad4b-d20f62abd0ce (ID of the user to update)
 "phone": "097-666-66-66"
 }
 * Response: None
-* Response Code: 204 (No Content)
+* Response Code: 200 (OK) / 204 (No Content) / 404 (Not Found)
+
+## 4. Delete a specific car from a specific order.
+* Request Type: DELETE
+* URL: https://suzuki.com.ua/orders/{orderId}/cars/{carId}
+* Parameters:  
+orderId: a89e0997-40db-4ddf-b493-3fe637ee5613 (ID of the order from which to remove the car)  
+carId: b4ed93fd-e2f5-443e-863b-1ec50c16f058 (ID of the car to remove from the order)  
+* Body: None
+* Response: None
+* Response Code: 200 (OK) / 204 (No Content) / 404 (Not Found)
