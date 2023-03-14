@@ -58,3 +58,11 @@ carId: b4ed93fd-e2f5-443e-863b-1ec50c16f058 (ID of the car to remove from the or
 * Body: None
 * Response: None
 * Response Code: 200 (OK) / 204 (No Content) / 404 (Not Found)
+
+## 5. View all cars but receive a server error.
+* Request Type: GET
+* URL: https://suzuki.com.ua/cars
+* Parameters: None
+* Body: None
+* Response: None
+* Response Code: 500 (Internal Server Error)
